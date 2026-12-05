@@ -1,0 +1,51 @@
+{
+  "name": "pickleball-round-robin",
+  "version": "1.0.0",
+  "description": "Zero-dependency Pickleball Round Robin & Rotating Doubles mixer scheduler (4-24 players, balanced partners, fair bye rotation, and live DUPR-friendly standings).",
+  "license": "MIT",
+  "author": "CourtBracket Engineering (https://courtbracket.com)",
+  "homepage": "https://courtbracket.com/pickleball-round-robin-generator",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lht916304584/pickleball-round-robin.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lht916304584/pickleball-round-robin/issues"
+  },
+  "type": "module",
+  "main": "./index.cjs",
+  "module": "./index.mjs",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.mjs",
+      "require": "./index.cjs"
+    }
+  },
+  "files": [
+    "index.mjs",
+    "index.cjs",
+    "index.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "test": "node --test ./test/pickleball.test.mjs",
+    "prepublishOnly": "npm test"
+  },
+  "keywords": [
+    "pickleball",
+    "pickleball-round-robin",
+    "pickleball-mixer",
+    "rotating-doubles",
+    "round-robin",
+    "tournament-scheduler",
+    "court-scheduler",
+    "whist-tournament"
+  ]
+}
